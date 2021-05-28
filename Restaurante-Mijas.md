@@ -18,6 +18,10 @@ Otra de las posibilidades será la interacción de otras entidades con el bar, d
 
 Al ejecutar el programa, lo primero que se le pedirá al usuario es presionar la tecla 'x' si quiere salir del programa en caso de haberlo ejecutado por error, si no es así, presione cualquier otra tecla y el programa comenzará su funcionamiento y le presentará el menú principal. El programa es sencillo de usar, sólo se tendrán que seguir los pasos que se expongan al usuario.
 
+```
+Ejemplo:
+```
+
 ![](https://github.com/aigora/twIE_2021-proyecto-mijas/blob/master/Images/imagen_proveedor.png)
 
 ## Funciones Implementadas:
@@ -61,9 +65,9 @@ Estas funciones son las contienen verdaderas labores del programa. Siendo honest
 ## Ficheros Utilizados:
 
 Hemos utilizado ficheros fundamentalmente para almacenar diferentes tipo de información, como por ejemplo: carta (1º, 2º y postre), fecha (día, mes y año)... Algunos ficheros son para su simple lectura, por ejemplo para leer un contrato o una lista de productos; y otros los cargará el propio usuario al utilizar la plataforma (se le indica cómo hacerlo en cada caso), ya sea espaciando cada dato por comas, barras etc. Estos datos se almacenan y luego podrán ser revisados y corregidos por el usuario de la misma manera que los introdujo.
-
+```
 Ejemplo de un fichero:
-
+```
 ![](https://github.com/aigora/twIE_2021-proyecto-mijas/blob/master/Images/Bebidas_fichero.png)
 
 ## Video de Ejemplo de Ejecución:   
