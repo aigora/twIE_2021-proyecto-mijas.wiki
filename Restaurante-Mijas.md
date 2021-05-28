@@ -18,6 +18,8 @@ Otra de las posibilidades será la interactuación de otras entidades con el bar
 
 Al ejecutar el programa, lo primero que se le pedirá al usuario es presionar la tecla 'x' si quiere salir del programa en caso de haberlo ejecutado por error, si no es así, presione cualquier otra tecla y el programa comenzará su funcionamiento y le presentará el menú principal. El programa es sencillo de usar, sólo se tendrán que seguir los pasos que se expongan al usuario.
 
+![] (https://github.com/aigora/twIE_2021-proyecto-mijas/blob/master/Images/imagen_proveedor.png)
+
 ## Funciones Implementadas:
 
 Usamos una función para cada identidad del usuario, que se ejecutan en el menú principal según la identidad que se elija. Cada función posee funciones secundarias que se ejecutarán conforme se avance en la plataforma. Hemos optado por esta organización para hacer que el código del menú sea simplemente ejecutar funciones desde un principio. 
