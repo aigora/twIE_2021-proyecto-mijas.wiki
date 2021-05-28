@@ -12,7 +12,7 @@ Con esto nos referimos a casos como:
 
 Como hemos mencionado anteriormente este programa realiza las funciones básicas referidas a un bar/restaurante, por lo que nos ofrece una variedad de actividades e interacciones.
 Una de ellas lógicamente será la de comer, tanto en solitario como en un grupo máximo de personas. El programa te dará la oportunidad de pedir primeros, segundo o terceros, los cuales almacenarán su información en ficheros auxiliares, que el programa deberá de leer.
-Otra de las posibilidades será la interactuación de otras entidades con el bar, donde el usuario podrá identificarse con un publicista, un proveedor de diferentes productos (comida, tabacos...) o con representantes del gobierno como inspectores de trabajo.
+Otra de las posibilidades será la interacción de otras entidades con el bar, donde el usuario podrá identificarse con un publicista, un proveedor de diferentes productos (comida, tabacos...) o con representantes del gobierno como inspectores de trabajo.
 
 ## Guía de Utilización:
 
@@ -60,7 +60,7 @@ Estas funciones son las contienen verdaderas labores del programa. Siendo honest
 
 ## Ficheros Utilizados:
 
-Hemos utilizado ficheros fundamentalmente para almacenar diferentes tipo de información, como por ejemplo: carta (1º, 2º y postre), fecha (dia, mes y año)... Algunos ficheros son para su simple lectura, por ejemplo para leer un contrato o una lista de productos; y otros los cargará el propio usuario al utilizar la plataforma (se le indica cómo hacerlo en cada caso), ya sea espaciando cada dato por comas, barras etc. Estos datos se almacenan y luego podrán ser revisados y corregidos por el usuario de la misma manera que los introdujo.
+Hemos utilizado ficheros fundamentalmente para almacenar diferentes tipo de información, como por ejemplo: carta (1º, 2º y postre), fecha (día, mes y año)... Algunos ficheros son para su simple lectura, por ejemplo para leer un contrato o una lista de productos; y otros los cargará el propio usuario al utilizar la plataforma (se le indica cómo hacerlo en cada caso), ya sea espaciando cada dato por comas, barras etc. Estos datos se almacenan y luego podrán ser revisados y corregidos por el usuario de la misma manera que los introdujo.
 
 ## Video de Ejemplo de Ejecución:   
 
