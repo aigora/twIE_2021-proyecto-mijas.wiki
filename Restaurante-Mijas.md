@@ -20,7 +20,41 @@ Al ejecutar el programa, lo primero que se le pedirá al usuario es presionar la
 
 ## Funciones Implementadas:
 
-Usamos una función para cada identidad del usuario, que se ejecutan en el menú principal según la identidad que se elija. Cada función posee funciones secundarias que se ejecutarán conforme se avance en la plataforma. Hemos optado por esta organización para hacer que el código del menú sea simplemente ejecutar funciones desde un principio. Estas funciones son las contienen verdaderas labores del programa. Siendo honestos, el programa podría haberse optimizado y organizado mejor, creando librerias que contuviesen funciones terciarias que agrupasen las funciones que se realizasen en el programa, dentro de cada identidad. Esto habría facilitado la lectura del código y su optimización.
+Usamos una función para cada identidad del usuario, que se ejecutan en el menú principal según la identidad que se elija. Cada función posee funciones secundarias que se ejecutarán conforme se avance en la plataforma. Hemos optado por esta organización para hacer que el código del menú sea simplemente ejecutar funciones desde un principio. 
+
+```
+printf("Bienvenido al Restaurante Mijas\n\n");
+printf("Con que identidad se relaciona?: \n");
+printf("Cliente 'C',Proveedor 'P', Publicista 'U', Gobierno 'G', Salir 'S':");
+scanf("%c", &op1);
+   switch (op1)
+   {
+    case 'C':
+    case 'c':
+       {
+         cliente();
+         main();
+         break;
+       }
+    case 'P':
+    case 'p':
+         proveedor();
+         break;
+    case 'u':
+    case 'U':
+         publicista();
+         main();
+         break;
+    case 'G':
+    case 'g':
+         gobierno();
+         main()
+         break;
+   }
+
+```
+
+Estas funciones son las contienen verdaderas labores del programa. Siendo honestos, el programa podría haberse optimizado y organizado mejor, creando librerías que contuviesen funciones terciarias que agrupasen las funciones que se realizasen en el programa, dentro de cada identidad. Esto habría facilitado la lectura del código y su optimización.
 
 ## Ficheros Utilizados:
 
