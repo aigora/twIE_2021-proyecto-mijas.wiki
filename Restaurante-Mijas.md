@@ -68,9 +68,9 @@ Hemos utilizado ficheros fundamentalmente para almacenar diferentes tipo de info
 
 Ejemplo de un fichero:
 
-```
+
 ![](https://github.com/aigora/twIE_2021-proyecto-mijas/blob/master/Images/Bebidas_fichero.png)
-```
+
 ## Video de Ejemplo de Ejecución:   
 
 
