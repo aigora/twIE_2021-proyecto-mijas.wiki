@@ -18,7 +18,7 @@ Otra de las posibilidades será la interactuación de otras entidades con el bar
 
 Al ejecutar el programa, lo primero que se le pedirá al usuario es presionar la tecla 'x' si quiere salir del programa en caso de haberlo ejecutado por error, si no es así, presione cualquier otra tecla y el programa comenzará su funcionamiento y le presentará el menú principal. El programa es sencillo de usar, sólo se tendrán que seguir los pasos que se expongan al usuario.
 
-![] (https://github.com/aigora/twIE_2021-proyecto-mijas/blob/master/Images/imagen_proveedor.png)
+![](https://github.com/aigora/twIE_2021-proyecto-mijas/blob/master/Images/imagen_proveedor.png)
 
 ## Funciones Implementadas:
 
